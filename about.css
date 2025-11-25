@@ -1,0 +1,31 @@
+* {
+    background-color: rgb(132, 128, 134);
+}
+
+#about-box {
+    height: 150vh;
+    width: 55vw;
+    margin: auto;
+
+    border: 5px solid rgb(79, 80, 72);
+    padding: 10px;
+}
+
+#name {
+    margin: auto;
+    width: 55vw;
+    color: rgb(20, 122, 122);
+    font-size: 7vw;
+    text-shadow: 9px 7px 10px black;
+   
+}
+
+.description {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+.hi {
+    font-size: larger;
+    text-decoration: underline;
+}
