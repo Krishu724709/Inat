@@ -1,0 +1,143 @@
+.horizTranslate {
+  -webkit-transition: 1.5s;
+  -moz-transition: 1.5s;
+  -ms-transition: 1.5s;
+  -o-transition: 1.5s;
+  transition: 1.5s;
+  margin-left: 40% !important;
+}
+
+.horizTranslater {
+  -o-transition: 1.5s;
+  -ms-transition: 1.5s;
+  -moz-transition: 1.5s;
+  -webkit-transition: 1.5s;
+  transition: 1.5s;
+  left: 55% !important;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: #000;
+}
+
+.down-up {
+  animation: down-up linear 3s;
+  animation-iteration-count: infinite;
+  transform-origin: 50% 50%;
+  -webkit-animation: down-up linear 3s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-transform-origin: 50% 50%;
+}
+
+@keyframes down-up {
+  0% {
+    transform: translate(1px, 0vh);
+  }
+
+  24% {
+    transform: translate(1px, 5vh);
+  }
+
+  50% {
+    transform: translate(1px, 12vh);
+  }
+
+  74% {
+    transform: translate(1px, 5vh);
+  }
+
+  100% {
+    transform: translate(1px, 0vh);
+  }
+}
+
+.up-down {
+  animation: up-down linear 2s;
+  animation-iteration-count: infinite;
+  transform-origin: 50% 50%;
+  -webkit-animation: up-down linear 2s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-transform-origin: 50% 50%;
+}
+
+@keyframes up-down {
+  0% {
+    transform: translate(1px, 0vh);
+  }
+
+  24% {
+    transform: translate(1px, -10vh);
+  }
+
+  50% {
+    transform: translate(1px, -20vh);
+  }
+
+  74% {
+    transform: translate(1px, -10vh);
+  }
+
+  100% {
+    transform: translate(1px, 0vh);
+  }
+}
+
+.left-right {
+  animation: left-right linear 3s;
+  animation-iteration-count: infinite;
+  transform-origin: 50% 50%;
+  -webkit-animation: left-right linear 3s;
+  -webkit-animation-iteration-count: infinite;
+  -webkit-transform-origin: 50% 50%;
+}
+
+@keyframes left-right {
+  0% {
+    transform: translate(0vw, 1px);
+  }
+
+  24% {
+    transform: translate(5vw, 1px);
+  }
+
+  50% {
+    transform: translate(9vw, 1px);
+  }
+
+  74% {
+    transform: translate(5vw, 1px);
+  }
+
+  100% {
+    transform: translate(0vw, 1px);
+  }
+}
+
+.Smain {
+  animation: Smain linear 3s;
+}
+
+@keyframes Smain {
+  0% {
+    /* display: block; */
+    opasity: 0;
+  }
+
+  24% {
+    opasity: 0.2;
+  }
+
+  50% {
+    opasity: 0.5;
+  }
+
+  74% {
+    opasity: 0.7;
+  }
+
+  100% {
+    opasity: 1;
+  }
+}
