@@ -1,0 +1,420 @@
+#main {
+    /* background: rgb(0, 0, 0); */
+    border: 4px solid rgb(255, 0, 0);
+    width: 70vw;
+    height: 92vh;
+    margin: 10px auto;
+    display: none;
+    /* opacity: 0; */
+    overflow: hidden;
+}
+
+.gover {
+    border: 2px red;
+    background-color: rgb(0, 0, 0);
+    float: left;
+    position: relative;
+    /* display: flex; */
+    border-style: hidden;
+    /* overflow: -moz-hidden-unscrollable; */
+    z-index: 2;
+}
+
+/* button wala   button wala   button wala   button wala   button wala   button wala   button wala  */
+#butt {
+    height: 5vh;
+    width: 4vw;
+    float: left;
+    padding: 4vh 0vw 0vh 2vw;
+    border-color: black black black black;
+    position: relative;
+    /* top: 74vh;
+    left: 0vw; */
+}
+
+#butt button {
+    background-color: black;
+    color: aliceblue;
+    height: 5vh;
+    width: 4vw;
+    border: solid red;
+}
+
+
+#finish {
+    height: 8vh;
+    width: 4vw;
+    padding: 4vh 2vw 0vh 0vw;
+    position: relative;
+    display: none;
+    z-index: 2;
+    float: right;
+}
+
+#finish button {
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    height: 5vh;
+    position: relative;
+    border: 2px solid red;
+}
+
+.kri {
+    position: absolute;
+    top: 12vh;
+}
+
+
+.hin {
+    display: block;
+    /* width: auto; */
+    position: absolute;
+    font-size: 25px;
+    margin: 4vh 5vw;
+    /* height: auto; */
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+#turm {
+    float: right;
+    font-size: 50px;
+    left: 34vw;
+}
+
+.chess {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red red;
+}
+
+/* .chess:hover{
+    background-color: green;
+} */
+#bboxx {
+    position: absolute;
+    /* width: 70vw; */
+    top: 26px;
+    left: 15vw;
+    display: none;
+    /* z-index: -1; */
+}
+
+/* div wala  div wala  div wala  div wala  div wala  div wala  div wala  div wala  div wala  div wala */
+
+
+#div-62 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+#div-63 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+#div-64 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+#div-65 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+#div-66 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+#div-67 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+
+#div-18 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red greenyellow;
+}
+
+#div-28 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red red;
+}
+
+#div-38 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red red;
+}
+
+#div-48 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red red;
+}
+
+#div-58 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red red;
+}
+
+#div-68 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black red;
+}
+
+#div-12 {
+    font-size: 34px;
+    text-align: center;
+    color: rgb(98, 214, 52);
+    text-decoration: underline;
+}
+
+#div-21 {
+    font-size: 34px;
+    text-align: center;
+    color: rgb(98, 214, 52);
+    text-decoration: underline;
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red black;
+}
+
+#div-23 {
+    font-size: 34px;
+    text-align: center;
+    color: rgb(98, 214, 52);
+    text-decoration: underline;
+}
+
+#div-32 {
+    font-size: 34px;
+    text-align: center;
+    color: rgb(98, 214, 52);
+    text-decoration: underline;
+}
+
+#div-11 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red black;
+}
+
+#div-31 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red black;
+}
+
+#div-41 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red black;
+}
+
+#div-51 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black greenyellow black;
+}
+
+#div-61 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black black black;
+}
+
+#div-71 {
+    height: 14vh;
+    width: 8.3vw;
+    border-color: black black red black;
+}
+
+
+/* massage wala  massage wala  massage wala  massage wala  massage wala  massage wala  massage wala */
+
+
+#mass {
+    position: absolute;
+    background-color: rgb(27, 23, 23);
+    height: auto;
+    width: 70vw;
+    border-radius: 50px;
+    margin: 15vw 15vw;
+    display: none;
+    color: cornsilk;
+    text-align: center;
+    font-size: 50px;
+    padding: 10vh 0 0 0;
+
+}
+
+#option {
+    border: 1px solid red;
+}
+
+.comm {
+    float: left;
+    height: 90px;
+    width: 150px;
+    border-radius: 50%;
+    display: flex;
+    margin: 3vh 3.5vw;
+    background-color: rgb(0, 0, 0);
+}
+
+.comm img {
+    margin-left: 3.5vw;
+    height: 70px;
+    margin-top: 2vh;
+}
+
+
+/* time wala */
+/* Mixin's */
+
+
+.wrapper {
+    position: absolute;
+    width: 50px;
+    margin: 0;
+    color: red;
+    z-index: 10;
+    left: 88vw;
+}
+
+#level-name {
+    position: absolute;
+    /* width: 50px; */
+    margin: 0;
+    color: red;
+    z-index: 10;
+    text-align: center;
+    font-size: 2em;
+}
+
+#seconds,
+#tens {
+    font-size: 2em;
+}
+
+#music-effect {
+    position: absolute;
+    display: none;
+}
+
+
+
+/* animations wala  animations wala  animations wala  animations wala */
+
+
+#loader {
+    border: 4px solid rgb(255, 0, 0);
+    width: 70vw;
+    height: 92vh;
+    margin: 10px auto;
+    overflow: hidden;
+    /* z-index: 3; */
+}
+
+.ass {
+    position: relative;
+    width: 660px;
+    margin: 10px auto;
+}
+
+.dott {
+    float: left;
+    width: 65px;
+}
+
+.dots {
+
+
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    margin: 65px 0 0 0;
+    color: #ff0000;
+    box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 0px, 63.8px -21.3px 0 0px,
+        21.3px 0 0 5.6px, 42.6px 0 0 5.6px, 63.8px 0 0 5.6px,
+        21.3px 21.3px 0 0px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 0px;
+    animation: dots-i2eob1md 2s infinite linear;
+}
+
+@keyframes dots-i2eob1md {
+    0% {
+        opacity: 0.1;
+        box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 0px, 63.8px -21.3px 0 5.6px,
+            21.3px 0 0 5.6px, 42.6px 0 0 0px, 63.8px 0 0 5.6px,
+            21.3px 21.3px 0 0px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 0px;
+    }
+
+    12.5% {
+        opacity: 0.2;
+        box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 0px, 63.8px -21.3px 0 5.6px,
+            21.3px 0 0 5.6px, 42.6px 0 0 0px, 63.8px 0 0 5.6px,
+            21.3px 21.3px 0 0px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 0px;
+    }
+
+    25% {
+        opacity: 0.3;
+
+        box-shadow: 21.3px -21.3px 0 5.6px, 42.6px -21.3px 0 0px, 63.8px -21.3px 0 5.6px,
+            21.3px 0 0 0px, 42.6px 0 0 0px, 63.8px 0 0 0px,
+            21.3px 21.3px 0 0px, 42.6px 21.3px 0 5.6px, 63.8px 21.3px 0 0px;
+    }
+
+    50% {
+        opacity: 0.5;
+
+        box-shadow: 21.3px -21.3px 0 5.6px, 42.6px -21.3px 0 5.6px, 63.8px -21.3px 0 0px,
+            21.3px 0 0 0px, 42.6px 0 0 0px, 63.8px 0 0 0px,
+            21.3px 21.3px 0 0px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 5.6px;
+    }
+
+    62.5% {
+        opacity: 0.4;
+
+        box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 0px, 63.8px -21.3px 0 0px,
+            21.3px 0 0 5.6px, 42.6px 0 0 0px, 63.8px 0 0 0px,
+            21.3px 21.3px 0 0px, 42.6px 21.3px 0 5.6px, 63.8px 21.3px 0 5.6px;
+    }
+
+    75% {
+        opacity: 0.3;
+
+        box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 5.6px, 63.8px -21.3px 0 0px,
+            21.3px 0 0 0px, 42.6px 0 0 0px, 63.8px 0 0 5.6px,
+            21.3px 21.3px 0 0px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 5.6px;
+    }
+
+    87.5% {
+        opacity: 0.2;
+
+        box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 5.6px, 63.8px -21.3px 0 0px,
+            21.3px 0 0 0px, 42.6px 0 0 5.6px, 63.8px 0 0 0px,
+            21.3px 21.3px 0 5.6px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 0px;
+    }
+
+    100% {
+        opacity: 0.1;
+
+        box-shadow: 21.3px -21.3px 0 0px, 42.6px -21.3px 0 5.6px, 63.8px -21.3px 0 0px,
+            21.3px 0 0 0px, 42.6px 0 0 5.6px, 63.8px 0 0 0px,
+            21.3px 21.3px 0 5.6px, 42.6px 21.3px 0 0px, 63.8px 21.3px 0 0px;
+    }
+}

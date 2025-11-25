@@ -1,0 +1,86 @@
+body {
+    color: red;
+    background-color: black;
+    /* transition: all 3s; */
+}
+
+* {
+    transition: all 1s ease;
+}
+
+.boxx {
+    width: 80vw;
+    height: 80vh;
+    display: flex;
+    margin: 0px auto;
+    align-items: center;
+    justify-items: center;
+    border: 2px solid red;
+}
+
+#hid {
+    position: absolute;
+}
+
+h3 {
+    font-size: 30px;
+    width: 12vw;
+    margin: 20px auto;
+}
+
+.boxx label {
+    font-size: 22px;
+    display: block;
+    margin: 20px 0px -10px;
+}
+
+#redirect {
+    width: 20vw;
+    margin: 0px auto;
+    font-size: 14px;
+    border: 2px solid #000000;
+    padding: 2px 45px;
+    border-radius: 15px;
+
+}
+
+.rr {
+    background-color: red;
+    color: black;
+}
+
+.bto:hover {
+    background-color: rgb(46 41 182);
+    color: white;
+    cursor: pointer;
+}
+
+.forrm {
+    width: 60%;
+    /* background: black; */
+    height: auto;
+    margin: auto;
+    text-align: center;
+}
+
+.iput {
+    border-radius: 15px;
+    width: 80%;
+    text-align: center;
+    padding: 8px;
+    font-size: 18px;
+}
+
+#btn {
+    margin: 25px 0 10px 0px;
+    font-size: 20px;
+    padding: 10px 30px;
+    border-radius: 15px;
+}
+
+/* .rbtn {} */
+
+/* 
+#Uname {}
+
+#Pname {} */

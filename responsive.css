@@ -1,0 +1,60 @@
+/* nav */
+@media screen and (max-width: 800px) {
+    
+    .logo img{
+        height: 8vh;
+        width: 24vw;
+    }
+}
+
+
+
+/* search */
+@media screen and (max-width: 800px) {
+    #search {
+        margin: auto;
+        width: 50vw;
+
+    }
+
+    #search input {
+        height: 37px;
+        width: 50vw;
+        font-size: 29px;
+        padding-left: 12px;
+        border-radius: 15px;
+        border: 0px solid gray;
+        background-color: rgb(174, 201, 224);
+        margin-top: 13px;
+        color: rgb(239 57 164);
+    }
+}
+
+
+
+/* card */
+
+
+@media screen and (max-width: 800px) {
+    .container {
+
+        flex-direction: column;
+
+    }
+
+    .card {
+        width: 100vw;
+    }
+
+    .download img {
+        height: 60px;
+        width: 150px;
+        background-color: rgb(32, 32, 32);
+    }
+
+    .card img {
+        height: 150px;
+        width: 170px;
+    }
+
+}

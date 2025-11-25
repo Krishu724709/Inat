@@ -1,0 +1,158 @@
+body {
+    background-color: black;
+    color: bisque;
+    height: 100%;
+}
+
+.cir {
+    position: relative;
+    /* background-color: antiquewhite; */
+    border: 2px solid red;
+    margin: auto;
+    border-radius: 50%;
+}
+
+/* .cir:hover {
+    background-color: aqua;
+} */
+
+#main {
+    width: 99vw;
+    height: 98vh;
+    position: absolute;
+    z-index: -1;
+}
+
+#abs {
+    position: absolute;
+}
+
+#t {
+    margin-top: 30px;
+    font-size: 30px;
+    color: red;
+    user-select: none;
+}
+
+#loog {
+    height: 50vh;
+    position: absolute;
+    top: 100px;
+    width: 25vw;
+    font-size: 36px;
+    font-family: cursive, monospace;
+    text-transform: capitalize;
+}
+
+#setting {
+    height: 8vh;
+    width: 5vw;
+    top: 85vh;
+    left: 4vw;
+    transition-duration: 0.5s;
+    z-index: 10;
+    position: absolute;
+    background-color: black;
+}
+
+#setting:hover {
+    height: 7vh;
+    width: 4vw;
+    top: 85.5vh;
+    left: 4.5vw;
+}
+
+#setting1 {
+    height: 8vh;
+    width: 5vw;
+    top: 85vh;
+    left: 4vw;
+    z-index: 7;
+    position: absolute;
+    background-color: red;
+}
+
+#profile_p {
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    transition: 1s cubic-bezier(0.73, -0.05, 0, 1.94);
+    top: 15px;
+    right: 50px;
+}
+
+.bold {
+    font-weight: 900;
+    text-decoration: underline;
+}
+
+#profile_p img {
+    border: 3px solid #FF5722;
+    transition: 1s cubic-bezier(0.73, -0.05, 0, 1.94);
+    border-radius: 50%;
+    padding: 5px;
+    height: 90px;
+    width: 90px;
+    margin: 5px;
+}
+
+#profile_p:hover {
+    top: 10px;
+    right: 55px;
+}
+
+#profile_p img:hover {
+    padding: 5px;
+    height: 100px;
+    width: 100px;
+}
+
+#cr {
+    position: absolute;
+    width: 190px;
+    top: 90vh;
+    left: 77vw;
+    user-select: none;
+}
+
+#c0 {
+    height: 3px;
+    width: 3px;
+    top: 285px;
+    z-index: 7;
+}
+
+#c1 {
+    height: 50px;
+    width: 50px;
+    top: 254px;
+    z-index: 6;
+}
+
+#c2 {
+    height: 100px;
+    width: 100px;
+    top: 176px;
+    z-index: 5;
+}
+
+#c3 {
+    height: 150px;
+    width: 150px;
+    top: 49px;
+    z-index: 4;
+}
+
+#c4 {
+    height: 200px;
+    width: 200px;
+    bottom: 128px;
+    z-index: 3;
+}
+
+#c5 {
+    height: 250px;
+    width: 250px;
+    bottom: 356px;
+    z-index: 2;
+}

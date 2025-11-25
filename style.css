@@ -1,0 +1,147 @@
+* {
+    background-color: rgb(104, 112, 119);
+    padding: 0;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#navbar {
+    background-color: rgb(51, 58, 65);
+    font-size: 15px;
+    height: 70px;
+    width: 100%;
+    font-weight: bold;
+    position: fixed;
+    top: 0px
+}
+
+.navl {
+    background-color: rgb(51, 58, 65);
+    float: left;
+    width: 100px;
+    color: rgb(173, 182, 185);
+    text-align: center;
+    padding: 26px 0px;
+
+}
+
+.navr {
+    background-color: rgb(51, 58, 65);
+    float: right;
+    width: 100px;
+    color: rgb(173, 182, 185);
+    text-align: center;
+    padding: 26px 0px;
+
+}
+
+.navl:hover {
+    background-color: rgb(51, 58, 65);
+    float: left;
+    width: 100px;
+    color: rgb(240, 251, 255);
+    text-align: center;
+    padding: 26px 0px;
+
+}
+
+.navr:hover {
+    background-color: rgb(51, 58, 65);
+    float: right;
+    width: 100px;
+    color: rgb(240, 251, 255);
+    text-align: center;
+    padding: 26px 0px;
+
+}
+
+.logo {
+    background-color: rgb(51, 58, 65);
+    float: left;
+    padding: 8px;
+
+}
+
+.logo img {
+    height: 50px;
+    width: 100px
+}
+
+#body {
+    margin: 51px 0px 0px 0px;
+}
+
+#search {
+    margin: auto;
+    width: 500px;
+
+}
+
+#search input {
+    height: 37px;
+    width: 500px;
+    font-size: 29px;
+    padding-left: 12px;
+    border-radius: 15px;
+    border: 0px solid gray;
+    background-color: rgb(174, 201, 224);
+    margin-top: 13px;
+    color: rgb(239 57 164);
+}
+
+#mainbody {
+    margin: 15px 0px 0px 0px;
+    border: 3px solid gray;
+}
+
+#contant {
+    width: 90%;
+    margin: auto;
+    color: rgb(167 160 172);
+}
+
+#contant h1 {
+    background-color: rgb(32, 32, 32);
+}
+
+#contant h4 {
+    background-color: rgb(32, 32, 32);
+}
+
+.moviesl {
+    background-color: rgb(32, 32, 32);
+    float: left;
+    height: 500px;
+    width: 200px;
+    padding: 15px 10px;
+    border: 2.5px solid gray;
+}
+
+.moviesr {
+    float: right;
+    background-color: rgb(32, 32, 32);
+    height: 500px;
+    width: 200px;
+    padding: 15px 10px;
+    border: 2.5px solid gray;
+}
+
+.moviesl img {
+    height: 150px;
+    width: 200px;
+}
+
+.moviesr img {
+    height: 150px;
+    width: 200px;
+}
+
+.download {
+    background-color: rgb(32, 32, 32);
+}
+
+.download img {
+    height: 80px;
+    width: 200px;
+    background-color: rgb(32, 32, 32);
+}
